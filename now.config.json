@@ -1,0 +1,10 @@
+{
+    "scope": "x_snc_report_b_saf",
+    "scopeId": "df3cc8a49f2532107f44bfa22524abfb",
+    "name": "Report a Safety Issue",
+    "tsconfigPath": "./src/server/tsconfig.json",
+    "licensing": {
+        "enforceLicense": "none"
+    },
+    "description": "See something, report something – be safe!"
+}
